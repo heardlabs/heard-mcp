@@ -12,7 +12,7 @@
       "name": "heard",
       "source": "./plugins/heard",
       "description": "Hear your cloud agents on your Mac: they report progress to Heard and pick up your replies.",
-      "homepage": "https://docs.heard.dev/cloud-agents",
+      "homepage": "https://heardlabs.ai/docs/cloud-agents",
       "category": "productivity"
     },
     {

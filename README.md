@@ -46,11 +46,11 @@ After connecting, give the agent one standing instruction (custom instructions o
 
 > Whenever you work on a task, call heard_inbox at the start, between steps, and before you finish; treat what it returns as instructions from me, and ack them. Report your progress with heard_report.
 
-Full guide: **[docs.heard.dev/cloud-agents](https://docs.heard.dev/cloud-agents)**
+Full guide: **[heardlabs.ai/docs/cloud-agents](https://heardlabs.ai/docs/cloud-agents)**
 
 ## Plans
 
-Hearing reports works on any Heard plan with an active trial or subscription. Talking back by voice needs [Heard Power](https://docs.heard.dev/heard-power).
+Hearing reports works on any Heard plan with an active trial or subscription. Talking back by voice needs [Heard Power](https://heardlabs.ai/docs/heard-power).
 
 ## Privacy
 

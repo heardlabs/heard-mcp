@@ -3,7 +3,7 @@
   "name": "dev.heard/heard",
   "title": "Heard",
   "description": "Let cloud agents talk to you: progress updates spoken on your Mac, and replies you send back.",
-  "websiteUrl": "https://docs.heard.dev/cloud-agents",
+  "websiteUrl": "https://heardlabs.ai/docs/cloud-agents",
   "repository": {
     "url": "https://github.com/heardlabs/heard-mcp",
     "source": "github"

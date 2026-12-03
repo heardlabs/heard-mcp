@@ -79,4 +79,4 @@ Your first name, your agent hours for the month, your rank on your board, and yo
 
 Turn your key off any time at [heard.dev/connect](https://heard.dev/connect). Getting a new key also turns off the old one.
 
-[Privacy](https://heard.dev/privacy) · [Terms](https://heard.dev/terms) · [Help](https://heard.dev/support) · [Docs](https://docs.heard.dev)
+[Privacy](https://heard.dev/privacy) · [Terms](https://heard.dev/terms) · [Help](https://heard.dev/support) · [Docs](https://heardlabs.ai/docs)
